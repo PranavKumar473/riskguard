@@ -1,0 +1,51 @@
+supplier_name,compliance_score,incident_count,financial_score
+Acme Corp,85,0,90
+Globex Corporation,65,2,40
+Soylent Corp,92,0,85
+Initech,45,5,30
+Umbrella Corporation,75,1,60
+Massive Dynamic,95,0,95
+Stark Industries,88,1,80
+Wayne Enterprises,98,0,99
+Cyberdyne Systems,55,3,45
+Tyrell Corporation,72,0,70
+Weyland-Yutani,60,4,50
+Oscorp,40,6,20
+LexCorp,78,1,65
+Virtucon,82,0,75
+Hooli,89,0,88
+Pied Piper,94,0,92
+Aviato,68,2,55
+Erlich Bachman Incubator,35,8,15
+Goliath National Bank,80,1,78
+Dunder Mifflin,62,3,48
+Wernham Hogg,58,2,42
+Vandelay Industries,70,0,68
+Kramerica Industries,45,4,25
+Bluth Company,50,5,35
+Sitwell Enterprises,85,0,82
+Stan U.S.A.,75,1,72
+Prestige Worldwide,30,10,10
+Entertainment 720,20,15,5
+Los Pollos Hermanos,90,0,90
+Madrigal Electromotive,88,1,85
+Aperture Science,65,3,50
+Black Mesa,78,1,70
+Vault-Tec,40,7,25
+Nuka-Cola Corporation,82,0,80
+Slurm,60,2,45
+MomCorp,95,0,98
+Planet Express,70,1,65
+Wonka Industries,85,0,88
+Spacely Space Sprockets,72,2,60
+Cogswell Cogs,68,1,58
+Sirius Cybernetics Corporation,55,4,40
+Rekall,65,2,55
+Buy n Large,92,0,95
+Satoq,80,1,75
+Encom,88,0,82
+Tessier-Ashpool,60,3,48
+Tyrell,75,1,70
+Shinra Electric Power Company,45,5,30
+Capsule Corporation,98,0,99
+Red Ribbon Army,35,8,20
